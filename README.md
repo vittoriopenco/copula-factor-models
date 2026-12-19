@@ -15,6 +15,7 @@ for the article "Copula Density Estimation in Factor Models".
 - `data/`: Data used in the empirical analysis.
 - `integration/`: Python code for risk price estimation,
   model diagnostics and Monte Carlo simulations.
+- `article_nlde/`: Manuscript and supplementary materials for the submission to Studies in Nonlinear Dynamics & Econometrics.
 
 ## Requirements
 
